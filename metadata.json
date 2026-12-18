@@ -1,0 +1,6 @@
+{
+  "name": "GTM Intelligence AI",
+  "description": "AI-Powered ICP Discovery, Company Intelligence, Lead Scoring & Personalized Outbound GTM Playbook for Developer Tools, AI Agents, LLM Applications, and Cloud Infrastructure Startups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
